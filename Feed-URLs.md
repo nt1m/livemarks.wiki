@@ -1,0 +1,11 @@
+# Feed URLs
+For testing and debugging
+
+## From #45
+- https://www.tomshardware.com/feeds/rss2/all.xml
+- http://feeds.bbci.co.uk/news/rss.xml
+- https://github.com/gorhill/uBlock/commits/master.atom
+- https://blogs.msdn.microsoft.com/feed/
+
+## Podcast
+- http://podcasts.files.bbci.co.uk/b006qykl.rss
