@@ -9,3 +9,4 @@ For testing and debugging
 
 ## Podcast
 - http://podcasts.files.bbci.co.uk/b006qykl.rss
+- https://www.npr.org/rss/podcast.php?id=510289
