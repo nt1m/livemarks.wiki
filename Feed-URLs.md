@@ -11,4 +11,4 @@ For testing and debugging
 - http://podcasts.files.bbci.co.uk/b006qykl.rss
 - https://www.npr.org/rss/podcast.php?id=510289
 
-- https://www.agenziaentrate.gov.it/wps/wcm/jspwcm/rssnews/rssNews.jsp (#82)
+- https://www.agenziaentrate.gov.it/wps/wcm/jspwcm/rssnews/rssNews.jsp ([issue 82](https://github.com/nt1m/livemarks/issues/82))
