@@ -1,6 +1,8 @@
 # Feed URLs
 For testing and debugging
 
+https://lorem-rss.herokuapp.com/
+
 ## From #45
 - https://www.tomshardware.com/feeds/rss2/all.xml
 - http://feeds.bbci.co.uk/news/rss.xml
