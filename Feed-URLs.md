@@ -17,3 +17,4 @@ https://lorem-rss.herokuapp.com/
 - https://www.agenziaentrate.gov.it/wps/wcm/jspwcm/rssnews/rssNews.jsp ([issue 82](https://github.com/nt1m/livemarks/issues/82))
 - https://www.theatlantic.com/feed/all/ ([issue 100](https://github.com/nt1m/livemarks/issues/100))
 - http://feeds.skynews.com/feeds/rss/uk.xml
+- https://www.imagemagick.org/download/digest.rdf (*not a feed* [issue 218](https://github.com/nt1m/livemarks/issues/218))
