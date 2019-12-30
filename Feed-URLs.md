@@ -18,3 +18,5 @@ https://lorem-rss.herokuapp.com/
 - https://www.theatlantic.com/feed/all/ ([issue 100](https://github.com/nt1m/livemarks/issues/100))
 - http://feeds.skynews.com/feeds/rss/uk.xml
 - https://www.imagemagick.org/download/digest.rdf (*not a feed* [issue 218](https://github.com/nt1m/livemarks/issues/218))
+- https://deathclawdesu.tumblr.com/rss ([issue 195](https://github.com/nt1m/livemarks/issues/195))
+- https://wheresmybubble.tumblr.com/rss ([issue 195](https://github.com/nt1m/livemarks/issues/195))
