@@ -20,3 +20,4 @@ https://lorem-rss.herokuapp.com/
 - https://www.imagemagick.org/download/digest.rdf (*not a feed* [issue 218](https://github.com/nt1m/livemarks/issues/218))
 - https://deathclawdesu.tumblr.com/rss ([issue 195](https://github.com/nt1m/livemarks/issues/195))
 - https://wheresmybubble.tumblr.com/rss ([issue 195](https://github.com/nt1m/livemarks/issues/195))
+- https://magic.wizards.com/en/rss/rss.xml?tags=Daily%20MTG&lang=en (*relative url* [issue 209](https://github.com/nt1m/livemarks/issues/209))
