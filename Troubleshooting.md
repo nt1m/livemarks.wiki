@@ -16,7 +16,7 @@ The following steps can be taken to help finding where the bug is from:
 
 * Perform the steps that reproduce the bug in the extension
 
-* Return to the Console, if any new logs appear, copy them and send them as a text file :)
+* Return to the Console, if any new logs/errors appear, copy them and send them as a text file :)
 
 Thanks again!
 
