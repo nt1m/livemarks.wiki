@@ -20,7 +20,7 @@ The following steps can be taken to help finding where the bug is from:
 
 Note that there may be sensitive data in the website URLs present in the error text, that you may want to filter out before sending the logs:
 
-For instance, "The connection to https://foo.bar/ was interrupted while the page was loading. background.js" could be filtered to do: "The connection to <website-url> was interrupted while the page was loading. background.js".
+For instance, `The connection to https://foo.bar/ was interrupted while the page was loading. background.js` could be filtered to do: `The connection to <website-url> was interrupted while the page was loading. background.js`.
 
 Thanks again!
 
