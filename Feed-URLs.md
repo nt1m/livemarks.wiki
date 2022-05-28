@@ -23,3 +23,4 @@ https://lorem-rss.herokuapp.com/
 - https://magic.wizards.com/en/rss/rss.xml?tags=Daily%20MTG&lang=en (*relative url* [issue 209](https://github.com/nt1m/livemarks/issues/209))
 - https://s.ch9.ms/Shows/Azure-Friday/feed/mp4high
 - https://www.youtube.com/feeds/videos.xml?user=JustinTimberlake
+- https://feed.ctrl.blog/latest.atom ([issue 383](https://github.com/nt1m/livemarks/issues/383))
